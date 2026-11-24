@@ -8,7 +8,7 @@ const config: EventoConfig = {
   titulo: "Networking & Masterclass Digital · Costa Rica",
   masterclass: "Tu negocio en piloto automático: IA en tu Marketing, Ventas y Operaciones",
   subtitulo: "Un evento en línea exclusivo para mexicanos emprendedores, empresarios y marcas personales que están construyendo desde Costa Rica. Conecta, aprende y aplica desde mañana.",
-  fechaTexto: "Jueves 26 de noviembre",
+  fechaTexto: "Martes 1 de diciembre",
   horarioLocal: "7:00 pm hora local",
   horarioCDMX: "7:00 pm CDMX",
   portadaSrc: "/eventos/portada-costa-rica.webp",
@@ -58,7 +58,7 @@ const config: EventoConfig = {
 
 export const metadata = {
   title: "Networking & Masterclass Digital · Costa Rica · Loreto Consultora",
-  description: "Jueves 26 de noviembre. Evento en línea para mexicanos emprendedores en Costa Rica. Networking + Masterclass: Tu negocio en piloto automático con IA.",
+  description: "Martes 1 de diciembre. Evento en línea para mexicanos emprendedores en Costa Rica. Networking + Masterclass: Tu negocio en piloto automático con IA.",
 };
 
 export default function EventoCostaRicaPage() {
