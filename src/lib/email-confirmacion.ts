@@ -13,9 +13,9 @@ const BANDERA: Record<string, string> = {
 };
 
 const MEET_LINK: Record<string, string> = {
-  "Costa Rica": "https://meet.google.com/urs-bqnz-syp",
-  "Colombia":   "https://meet.google.com/wup-pizh-xta",
-  "Chile":      "https://meet.google.com/qaa-tizw-ctu",
+  "Costa Rica": "https://meet.google.com/yyd-hqeq-pwx",
+  "Colombia":   "https://meet.google.com/jip-oxci-urk",
+  "Chile":      "https://meet.google.com/hzx-tfsu-hyy",
   "Panamá":     "https://meet.google.com/agg-fmpb-sxg",
 };
 

@@ -17,10 +17,10 @@ const MASTERCLASS_MAP: Record<string, string> = {
 };
 
 const FECHA_MAP: Record<string, string> = {
-  "Costa Rica": "Jueves 26 de noviembre · 7:00 pm hora local",
-  "Colombia":   "Miércoles 2 de diciembre · 7:00 pm hora local",
-  "Chile":      "Jueves 3 de diciembre · 7:00 pm hora local",
-  "Panamá":     "Jueves 3 de diciembre · 7:00 pm hora local",
+  "Costa Rica": "Lunes 21 de diciembre · 7:00 pm hora local",
+  "Colombia":   "Lunes 21 de diciembre · 7:00 pm hora local",
+  "Chile":      "Martes 22 de diciembre · 7:00 pm hora local",
+  "Panamá":     "Martes 22 de diciembre · 7:00 pm hora local",
 };
 
 export async function POST(req: NextRequest) {
