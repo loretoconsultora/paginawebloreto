@@ -8,7 +8,7 @@ const config: EventoConfig = {
   titulo: "Networking & Masterclass Digital · Colombia",
   masterclass: "Tu negocio en piloto automático: IA en tu Marketing, Ventas y Operaciones",
   subtitulo: "Una noche de networking y masterclass para mexicanos que están construyendo desde Colombia. Aprende cómo la IA puede hacer que tu negocio trabaje para ti.",
-  fechaTexto: "Miércoles 2 de diciembre",
+  fechaTexto: "Lunes 21 de diciembre",
   horarioLocal: "7:00 pm hora local",
   horarioCDMX: "6:00 pm CDMX",
   portadaSrc: "/eventos/portada-colombia.webp",
@@ -54,12 +54,12 @@ const config: EventoConfig = {
     { q: "¿Puedo compartirlo con alguien más?", a: "Sí, siempre que la otra persona se registre por separado." },
   ],
 
-  ctaFinalTexto: "Hay emprendedores mexicanos en Colombia que ya están usando IA para trabajar menos y vender más.\nEsta noche puedes ser uno de ellos.",
+  ctaFinalTexto: "Hay emprendedores mexicanos en Colombia que ya están usando IA para trabajar menos y vender más.\nEl 21 de diciembre puedes ser uno de ellos.",
 };
 
 export const metadata = {
   title: "Networking & Masterclass Digital · Colombia · Loreto Consultora",
-  description: "Miércoles 2 de diciembre. Evento en línea para mexicanos emprendedores en Colombia. Networking + Masterclass: Tu negocio en piloto automático con IA.",
+  description: "Lunes 21 de diciembre. Evento en línea para mexicanos emprendedores en Colombia. Networking + Masterclass: Tu negocio en piloto automático con IA.",
 };
 
 export default function EventoColombiaPage() {

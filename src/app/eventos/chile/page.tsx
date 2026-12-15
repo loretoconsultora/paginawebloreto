@@ -8,7 +8,7 @@ const config: EventoConfig = {
   titulo: "Networking & Masterclass Digital · Chile",
   masterclass: "Publicidad Digital que sí convierte: El método para escalar tu negocio este 2027",
   subtitulo: "Deja de gastar en anuncios que no funcionan. Un evento en línea para mexicanos emprendedores en Chile que quieren crecer con publicidad digital que realmente convierte.",
-  fechaTexto: "Jueves 3 de diciembre",
+  fechaTexto: "Martes 22 de diciembre",
   horarioLocal: "7:00 pm hora local",
   horarioCDMX: "4:00 pm CDMX",
   portadaSrc: "/eventos/portada-chile.webp",
@@ -53,12 +53,12 @@ const config: EventoConfig = {
     { q: "¿Puedo compartirlo con alguien más?", a: "Sí, siempre que la otra persona se registre por separado." },
   ],
 
-  ctaFinalTexto: "Tu siguiente cliente está en internet. El problema no es el presupuesto — es no saber cómo encontrarlo.\nEsta noche cambia eso.",
+  ctaFinalTexto: "Tu siguiente cliente está en internet. El problema no es el presupuesto — es no saber cómo encontrarlo.\nEl 22 de diciembre cambia eso.",
 };
 
 export const metadata = {
   title: "Networking & Masterclass Digital · Chile · Loreto Consultora",
-  description: "Jueves 3 de diciembre. Evento en línea para mexicanos emprendedores en Chile. Networking + Masterclass: Publicidad Digital que sí convierte.",
+  description: "Martes 22 de diciembre. Evento en línea para mexicanos emprendedores en Chile. Networking + Masterclass: Publicidad Digital que sí convierte.",
 };
 
 export default function EventoChilePage() {
