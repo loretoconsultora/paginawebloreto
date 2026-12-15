@@ -165,6 +165,9 @@ function HeroForm({ config }: { config: EventoConfig }) {
       });
       if (!res.ok) throw new Error("error");
       setSent(true);
+      if (typeof window !== "undefined" && (window as any).fbq) {
+        (window as any).fbq("track", "Lead", { content_name: `Networking ${config.pais}` });
+      }
     } catch {
       alert("Hubo un problema al registrarte. Intenta de nuevo o escríbenos por WhatsApp.");
     } finally {
@@ -235,6 +238,9 @@ function RegistroModal({ config, onClose }: { config: EventoConfig; onClose: () 
                   const res = await fetch("/api/registro", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ ...form, pais: config.pais }) });
                   if (!res.ok) throw new Error();
                   setSent(true);
+                  if (typeof window !== "undefined" && (window as any).fbq) {
+                    (window as any).fbq("track", "Lead", { content_name: `Networking ${config.pais}` });
+                  }
                 } catch { alert("Hubo un problema. Intenta de nuevo o contáctanos por WhatsApp."); }
                 finally { setLoading(false); }
               }}
